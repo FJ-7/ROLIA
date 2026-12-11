@@ -33,9 +33,12 @@ header {
   width:100%;
 }
 
-.brand img {
+.brand video {
   display: block;
+  pointer-events: none;
+  mix-blend-mode: darken; /* white video background disappears into the page */
   width: min(400px, 100%);
+  height: auto;
   
 }
 
@@ -90,7 +93,7 @@ main {
 
 a {
   text-decoration: none;
-  color: #cfc7fc;
+  color: #6b5fd3;
   font-size: 15px;
   font-weight: 400;
   
@@ -99,7 +102,7 @@ a {
 
 
 a:hover {
-  color: #fe0100; /* Keeps text white, or change to match the glow */
+  color: #fe0100;
   
   /* Stacking text-shadows creates the ambient glow effect */
   text-shadow: 
@@ -175,19 +178,19 @@ a:hover {
     padding: 6px;
   }
 
-  .brand img {
+  .brand video {
     width: 85%;
   }
 
   .brand p {
-    font-size: 11px;
-    letter-spacing: .02em;
+    font-size: 13px;
+    letter-spacing: .05em;
   }
 
   main > p {
-    font-size: 12px;
-    line-height: 1.4;
-    letter-spacing: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    letter-spacing: .02em;
   }
 
   .contact {
@@ -196,7 +199,7 @@ a:hover {
   }
 
   a {
-    font-size: 12px;
+    font-size: 14px;
   }
 }
 
